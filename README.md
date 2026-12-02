@@ -1,6 +1,6 @@
 # Invasive ants have high bitterness tolerance
 
-## Code abd data for 
+## Code and data for 
 ## Wagner et al. (2027) Invasive ants have high bitterness  tolerance
 #### (title is subject to change) 
 
