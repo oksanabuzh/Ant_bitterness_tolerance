@@ -1,0 +1,19 @@
+sample_id,Area,Uninfested_infested,treatment,treatment_name
+CA_Infested_A,CA,Infested,A,Medium bitter
+CA_Infested_B,CA,Infested,B,Pure sucrose
+CA_Infested_C,CA,Infested,C,High bitter
+CA_Uninfested_A,CA,Uninfested,A,Medium bitter
+CA_Uninfested_B,CA,Uninfested,B,Pure sucrose
+CA_Uninfested_C,CA,Uninfested,C,High bitter
+PD_Infested_A,PD,Infested,A,Medium bitter
+PD_Infested_B,PD,Infested,B,Pure sucrose
+PD_Infested_C,PD,Infested,C,High bitter
+PD_Uninfested_A,PD,Uninfested,A,Medium bitter
+PD_Uninfested_B,PD,Uninfested,B,Pure sucrose
+PD_Uninfested_C,PD,Uninfested,C,High bitter
+SC_Infested_A,SC,Infested,A,Medium bitter
+SC_Infested_B,SC,Infested,B,Pure sucrose
+SC_Infested_C,SC,Infested,C,High bitter
+SC_Uninfested_A,SC,Uninfested,A,Medium bitter
+SC_Uninfested_B,SC,Uninfested,B,Pure sucrose
+SC_Uninfested_C,SC,Uninfested,C,High bitter

@@ -1,0 +1,11 @@
+Model,Predictor,NumDF,DenDF,F_value,p.value
+Invasion status,invasive_status,1,8,4.87,0.0584
+Invasion status,Quinine,1,48,20.43,0
+Invasion status,Time_min,1,48.12,0.18,0.6756
+Species group,sp_traits,2,13.67,8.48,0.004
+Species group,Time_min,1,46.05,1.12,0.2962
+Species group,Quinine,1,46.05,22.34,0
+Species group,sp_traits:Time_min,2,46.04,6.93,0.0023
+Ecological importance,ecol_importance,1,7.85,11.52,0.0097
+Ecological importance,Quinine,1,48.17,20.47,0
+Ecological importance,Time_min,1,48.26,0.21,0.6478
