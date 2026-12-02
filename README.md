@@ -1,16 +1,17 @@
 # Invasive ants have high bitterness tolerance
 
-# Code abd data for 
-# Wagner et al. (2027) Invasive ants have high bitterness  tolerance
-### (title is subject to change) 
+## Code abd data for 
+## Wagner et al. (2027) Invasive ants have high bitterness  tolerance
+#### (title is subject to change) 
 
 
-# Part 1: Laboratory study
 
+## Part 1: Laboratory study
+in preparation
 
-# Part 2: Field study
+## Part 2: Field study
 
-## Experimental design
+### Experimental design
 
 We conducted a dual-choice field experiment with 10 ant species in Catalonia, Spain, in 2025.
 
@@ -31,20 +32,6 @@ Each replicate contained two feeder pairs:
 
 We recorded the number of ants feeding on each solution at each observation time.
 
-## Studied species
-
-| Species | Ecological group |
-|---|---|
-| *Lasius neglectus* | Invasive species |
-| *Linepithema humile* | Invasive species |
-| *Tapinoma darioi* | Invasive species |
-| *Crematogaster scutellaris* | Pest species |
-| *Lasius grandis* | Pest species |
-| *Aphaenogaster senilis* | Key species |
-| *Camponotus cruentatus* | Key species |
-| *Messor barbarus* | Key species |
-| *Pheidole pallidula* | Key species |
-| *Tetramorium caespitum* | Key species |
 
 ## Repository structure
 
@@ -63,18 +50,25 @@ repository/
 └── LICENSE
 ```
 
-### Data files
+## Data Files
 
-| File | Description |
-|---|---|
-| `Bittering agent acceptance_TFG.csv` | Original experimental data containing observations of ant feeding abundance. |
-| `Species_traits.csv` | Ecological classifications of the studied ant species. |
-| `Field_Predicted_probabilities.csv` | Species-specific feeding probabilities and their standard errors estimated using the binomial GLMM. |
-| `Metadata.csv` | Description of dataset variables, units, identifiers, and experimental treatments. |
+#### Raw Data (`data-raw/`)
+Contains raw data used in this study.
 
-### R scripts
+See [data_raw/README.md](data-raw) for details.
 
-`Field_Experiment_Analysis.R`contains the code for:
+#### Processed Data (`data/`)
+Contains data prepared and used in this study.
+
+See [data/README.md](data) for details.
+
+
+
+### R scripts (`R/`)
+
+The project contains several R scripts that process and analyze the data:
+
+`Field_Experiment_Analysis.R`contains the code for data analysis from the field experimnt:
 - Data preparation and transformation.
 - Exploratory data analysis.
 - Statistical modelling.
@@ -83,6 +77,13 @@ repository/
 - Visualization of results.
 
 
+### Results (`results/`)
+Contains output tables and figures from analyses:
+- Model results summaries
+- Statistical test results
+- Generated figures
+
+See [results/README.md](results) for details.
 
 ## Citation
 
@@ -100,11 +101,6 @@ This repository accompanies the associated scientific publication and provides t
 
 ## Contact
 
-For questions regarding the statistical analyses, please contact:
-
-[Oksana Buzhdygan]
-
-[Freie Universität Berlin]
-
-[oksana.buzh@fu-berlin.de ]
+For questions regarding the code and statistical analyses, please contact:
+Oksana Buzhdygan, oksana.buzh@fu-berlin.de
 
