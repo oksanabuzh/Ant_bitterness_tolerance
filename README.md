@@ -51,15 +51,14 @@ repository/
 ```
 
 ## Data Files
+### All data required to reproduce the analyses of this study will be awailable available open access upon publication of the associated manuscript.
 
 #### Raw Data (`data-raw/`)
 Contains raw data used in this study.
-
 See [data_raw/README.md](data-raw) for details.
 
 #### Processed Data (`data/`)
 Contains data prepared and used in this study.
-
 See [data/README.md](data) for details.
 
 
@@ -94,6 +93,7 @@ If you use the data or code from this repository, please cite the associated pub
 ## Data and code availability
 
 This repository accompanies the associated scientific publication and provides the data and analytical code required to reproduce the reported statistical analyses.
+On paper acceptance the final repository will be submitted into Zenodo repository with a doi link.
 
 ## License
 
