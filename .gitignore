@@ -1,3 +1,9 @@
+# Data folder
+# data/
+#data/raw_data
+
+data
+
 # History files
 .Rhistory
 .Rapp.history
